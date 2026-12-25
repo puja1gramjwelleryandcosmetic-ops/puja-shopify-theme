@@ -1,0 +1,29 @@
+/* Puja 1 Gram Gold And Cosmetic - brand styles */
+:root {
+  --puja-red: #a8132b;
+  --puja-red-dark: #7d0d1f;
+  --puja-gold: #c9a24b;
+  --puja-gold-light: #f3e3b8;
+  --puja-cream: #fff9ef;
+  --puja-ink: #2b1a1a;
+}
+
+body {
+  background-color: var(--puja-cream);
+  color: var(--puja-ink);
+}
+
+.header__heading-link,
+.header__heading {
+  color: var(--puja-red);
+  letter-spacing: 0.06em;
+}
+
+.announcement-bar {
+  background-color: var(--puja-red);
+  color: var(--puja-gold-light);
+}
+
+h1, h2, h3 {
+  color: var(--puja-red-dark);
+}
