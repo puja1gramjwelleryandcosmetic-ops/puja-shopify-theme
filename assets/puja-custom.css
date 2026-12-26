@@ -68,3 +68,12 @@ h1, h2, h3 {
 .header__heading-link span {
   color: var(--puja-red);
 }
+
+/* Homepage banner: solid red, no demo picture */
+.banner {
+  background-color: var(--puja-red);
+}
+
+.banner__media {
+  display: none;
+}
