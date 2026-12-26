@@ -47,6 +47,84 @@
         "show_text_below": false
       }
     },
+    "category_list": {
+      "type": "collection-list",
+      "blocks": {
+        "col_1": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "necklaces"
+          }
+        },
+        "col_2": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "mangalsutra"
+          }
+        },
+        "col_3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "earrings"
+          }
+        },
+        "col_4": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bangles"
+          }
+        },
+        "col_5": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "rings"
+          }
+        },
+        "col_6": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "chains"
+          }
+        },
+        "col_7": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "nath"
+          }
+        },
+        "col_8": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "bajuband-and-kamarpatta"
+          }
+        }
+      },
+      "block_order": [
+        "col_1",
+        "col_2",
+        "col_3",
+        "col_4",
+        "col_5",
+        "col_6",
+        "col_7",
+        "col_8"
+      ],
+      "settings": {
+        "title": "Shop by category",
+        "heading_size": "h2",
+        "image_ratio": "square",
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "featured_collection": {
       "type": "featured-collection",
       "settings": {
@@ -161,6 +239,7 @@
   },
   "order": [
     "image_banner",
+    "category_list",
     "featured_collection",
     "shop_info",
     "about_shop"
